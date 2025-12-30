@@ -29,4 +29,12 @@ export class LoginPage {
   async clickLogin(): Promise<void> {
     await this.loginButton.click();
   }
+
+  async getSuccessMessage(): Promise<string> {
+    return (await this.messageBanner.textContent()) || '';
+  }
+
+  async getErrorMessage(): Promise<string> {
+    return (await this.messageBanner.textContent()) || '';
+  }
 }
