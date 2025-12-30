@@ -79,3 +79,61 @@ To verify:
 ```bash
 node -v
 git --version
+```
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/<your-username>/hmcts-test-automation-challenge.git
+```
+
+2. Navigate into the project:
+```bash
+cd hmcts-test-automation-challenge
+
+```
+
+3. Install dependencies:
+```bash
+npm install
+
+```
+
+4. Install Playwright browsers:
+```bash
+npx playwright install
+
+```
+
+
+### Running the Tests
+Run all tests (headless – default)
+
+```bash
+npx playwright test
+```
+
+Run tests with visible browser
+```bash
+npx playwright test --headed
+
+```
+
+Run using Playwright Test UI (recommended for demo/debugging)
+```bash
+npx playwright test --ui
+
+```
+
+Test Reports
+
+After test execution, an HTML report is generated automatically.
+
+To view the report:
+
+```bash
+
+npx playwright show-report
+```
+
