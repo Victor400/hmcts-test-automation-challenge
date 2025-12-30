@@ -15,4 +15,18 @@ export class LoginPage {
     this.loginButton = page.locator('button[type="submit"]');
     this.messageBanner = page.locator('#flash');
   }
+
+  async navigate(): Promise<void> {
+    await this.page.goto('/login');
+  }
+
+  async login(username: string, password: string): Promise<void> {
+    await this.usernameInput.fill(username);
+    await this.passwordInput.fill(password);
+    await this.loginButton.click();
+  }
+
+  async clickLogin(): Promise<void> {
+    await this.loginButton.click();
+  }
 }
